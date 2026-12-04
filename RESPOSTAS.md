@@ -1,11 +1,15 @@
+# Respostas — Prova Prática Individual de DW2 — Versão C
+
+Nome: Carlos Daniel Nogueira Silva
+RA:
 
 ## R1 (Item 10)
 
-Status da página  /  :
+Status da página  /  : 302
 
-Status da API  /api/oficinas  :
+Status da API  /api/oficinas  : 401
 
-Explicação:
+Explicação: A página inicial redireciona para a tela de login (302). A API não redireciona: sem autenticação, responde diretamente com 401 e uma mensagem de erro em JSON.
 
 ## R2 (Item 11)
 
