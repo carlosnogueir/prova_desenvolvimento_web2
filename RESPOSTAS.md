@@ -13,6 +13,6 @@ Explicação: A página inicial redireciona para a tela de login (302). A API n�
 
 ## R2 (Item 11)
 
-Status observado:
+Status observado: 405
 
-Explicação:
+Explicação: O servidor reconheceu o endereço `/api/oficinas`, mas não permite o método PUT nessa rota. Por isso, respondeu “Method Not Allowed” (método não permitido).
